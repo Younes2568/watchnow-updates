@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 33,
-  "latestVersionName": "28.1.0",
-  "forceUpdate": true,
+  "latestVersionCode": 32,
+  "latestVersionName": "28.0.0",
+  "forceUpdate": false,
   "apkUrl": "https://github.com/Younes2568/watchnow-updates/releases/latest/download/WatchNow_Premium.apk",
   "titleEn": "New Update Available",
   "titleAr": "تحديث جديد متوفر",
-  "notesEn": "Faster streaming, improved security, and smoother playback.",
-  "notesAr": "بث أسرع، حماية محسّنة، وتجربة مشاهدة أكثر سلاسة."
+  "notesEn": "Performance improvements and fixes for a smoother viewing experience.",
+  "notesAr": "تحسينات في الأداء وإصلاحات لمشاهدة أسرع وأكثر سلاسة."
 }
