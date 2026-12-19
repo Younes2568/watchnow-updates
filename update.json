@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 33,
   "latestVersionName": "28.1.0",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "apkUrl": "https://github.com/Younes2568/watchnow-updates/releases/latest/download/WatchNow_Premium.apk",
   "titleEn": "New Update Available",
   "titleAr": "تحديث جديد متوفر",
